@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Tienda FIFA</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="image/figma A.png" alt="Logo Figma">
+  </div>
+  <div class="links">
+    <a href="productos.html" class="nav-btn">Productos</a>
+    <a href="index.html" class="nav-btn">Contacto</a>
+    <a href="#" class="nav-btn">Soporte</a>
+  </div>
+</nav>
+
+
+
+  <!-- Contenedor principal -->
+  <div class="container">
+    <!-- Sidebar filtros -->
+    <aside class="sidebar">
+      <h3>Palabras clave</h3>
+      <div class="tags">
+        <span class="tag">Uniforme ✕</span>
+        <span class="tag">Termos ✕</span>
+        <span class="tag">Balón ✕</span>
+      </div>
+
+      <h4>Uniforme</h4>
+      <p class="desc">De tus equipos favoritos</p>
+
+      <h4>Termos</h4>
+      <p class="desc">Termos personalizados de tus equipos favoritos</p>
+
+      <h4>Balón</h4>
+      <p class="desc">Balones de alta calidad</p>
+
+      <h3>Rango de precio</h3>
+      <input type="range" min="0" max="100" step="1">
+      <p>$0 - $100</p>
+
+      <h3>Color</h3>
+      <label><input type="checkbox"> Verde</label><br>
+      <label><input type="checkbox"> Rojo</label><br>
+      <label><input type="checkbox"> Azul</label><br>
+
+      <h3>Tamaño</h3>
+      <label><input type="checkbox"> Chica (X)</label><br>
+      <label><input type="checkbox"> Mediana (M)</label><br>
+      <label><input type="checkbox"> Grande (G)</label><br>
+    </aside>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+      <!-- Barra superior -->
+      <div class="top-bar">
+        <input type="text" placeholder="Buscar">
+        <button class="tag">✔️ Nuevo</button>
+        <button class="filter-btn">Precio ascendente</button>
+        <button class="filter-btn">Precio descendente</button>
+        <button class="filter-btn">Calificación</button>
+      </div>
+
+      <!-- Grid de productos -->
+      <div class="grid">
+        <div class="card">
+          <img src="image/imagePage2/Playera Ve.jpeg" alt="Uniforme México">
+          <h4>Playera de la selección Mexicana</h4>
+          <p>$1,500</p>
+        </div>
+        <div class="card">
+          <img src="image/imagePage2/Playera RO.png" alt="Uniforme Emirates">
+          <h4>Playera de Emirates (Roja)</h4>
+          <p>$1,200</p>
+        </div>
+        <div class="card">
+          <img src="image/imagePage2/Balon Blanco.webp" alt="Balón Champions">
+          <h4>Balón de la Champions</h4>
+          <p>$800</p>
+        </div>
+        <div class="card">
+          <img src="image/imagePage2/Termo Ro.webp" alt="Termo Chivas">
+          <h4>Termo de las Chivas (rojo)</h4>
+          <p>$200</p>
+        </div>
+        <div class="card">
+          <img src="image/imagePage2/Termo Az.webp" alt="Termo Barcelona">
+          <h4>Termo de FC Barcelona</h4>
+          <p>$250</p>
+        </div>
+        <div class="card">
+          <img src="image/imagePage2/Balon Negro.jpg" alt="Balón Mundial 2025">
+          <h4>Balón del Mundial 2025</h4>
+          <p>$900</p>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-left">
+      <img src="image/Figma.png" alt="Figma logo" class="logo">
+      <div class="social-icons">
+        <img src="image/X Logo.png" alt="X">
+        <img src="image/Logo Instagram.png" alt="Instagram">
+        <img src="image/Logo YouTube.png" alt="YouTube">
+        <img src="image/LinkedIn.png" alt="LinkedIn">
+      </div>
+    </div>
+
+    <div class="footer-columns">
+      <div class="footer-column">
+        <h4>Casos de uso</h4>
+        <a href="#">Diseño de Interfaz de Usuario</a>
+        <a href="#">Diseño de Experiencia de Usuario</a>
+        <a href="#">Estructura alámbrica</a>
+        <a href="#">Diagrama</a>
+        <a href="#">Reunión creativa</a>
+        <a href="#">Pizarrón en línea</a>
+        <a href="#">Colaboración en equipo</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Explorar</h4>
+        <a href="#">Diseño</a>
+        <a href="#">Prototipado</a>
+        <a href="#">Características de desarrollo</a>
+        <a href="#">Sistemas de diseño</a>
+        <a href="#">Características de colaboración</a>
+        <a href="#">Proceso de diseño</a>
+        <a href="#">FigJam</a>
+      </div>
+
+      <div class="footer-column">
+        <h4>Recursos</h4>
+        <a href="#">Blog</a>
+        <a href="#">Mejores prácticas</a>
+        <a href="#">Colores</a>
+        <a href="#">Círculo cromático</a>
+        <a href="#">Soporte</a>
+        <a href="#">Desarrolladores</a>
+        <a href="#">Biblioteca de recursos</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
